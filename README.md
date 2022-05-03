@@ -1,0 +1,11 @@
+# OrbitIndex
+
+OrbitIndex is a small command-line tool that helps solo developers keep track of tiny personal projects, ideas, and "orbits" of work.
+
+The goal is to provide a lightweight way to:
+- capture project ideas quickly
+- add small progress notes as you go
+- tag entries so you can filter them later
+
+The tool is intentionally simple: a single executable with a text-based storage backend.
+
