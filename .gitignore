@@ -1,0 +1,11 @@
+# basic ignores
+AGENTS.md
+__pycache__/
+*.pyc
+.env
+
+# editor junk
+.vscode/
+.idea/
+.DS_Store
+
