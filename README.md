@@ -9,3 +9,18 @@ The goal is to provide a lightweight way to:
 
 The tool is intentionally simple: a single executable with a text-based storage backend.
 
+
+## Basic usage
+
+Add a quick note:
+
+```bash
+orbitindex add "Investigate small CLI idea" #cli #experiment
+```
+
+List everything tagged as `cli`:
+
+```bash
+orbitindex list cli
+```
+
