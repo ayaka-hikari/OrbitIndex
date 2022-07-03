@@ -2,7 +2,11 @@ import sys
 from pathlib import Path
 
 
-DEFAULT_DB_PATH = Path.home() / ".orbitindex.txt"
+from .config import default_settings
+
+
+settings = default_settings()
+DEFAULT_DB_PATH = settings.db_path
 
 
 def load_entries(db_path: Path) -> list[str]:
