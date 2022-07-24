@@ -12,10 +12,14 @@ DEFAULT_DB_PATH = settings.db_path
 def load_entries(db_path: Path) -> list[str]:
     if not db_path.exists():
         return []
-    return db_path.read_text(encoding="utf-8").splitlines()
+    raw = db_path.read_text(encoding="utf-8")
+    return [line for line in raw.splitlines() if line.strip()]
 
 
 def save_entries(db_path: Path, entries: list[str]) -> None:
+    if not entries:
+        db_path.write_text("", encoding="utf-8")
+        return
     db_path.write_text("\n".join(entries) + "\n", encoding="utf-8")
 
 
