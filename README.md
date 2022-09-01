@@ -24,3 +24,10 @@ List everything tagged as `cli`:
 orbitindex list cli
 ```
 
+
+
+## Development notes
+
+I am keeping this intentionally small so it stays easy to reason about.
+If it turns out to be useful, I might split the code into a few more modules
+and add a basic config file format. For now I just want a frictionless log.
